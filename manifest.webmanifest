@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "Study Space \u2014 Study Planner",
+  "short_name": "Study Space",
+  "description": "A calm, customizable study planner with a lightweight Study Buddy.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#101426",
+  "theme_color": "#a9a8ff",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
